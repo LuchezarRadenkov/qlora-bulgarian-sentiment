@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+# secrets
+.env
+*.key
+# archives, data and weights (too big for git)
+*.zip
+data/*.csv
+*.pt
+*.onnx
+*.engine
+*.keras
+*.h5
+*.safetensors
+outputs/
+checkpoints/
+runs/
+# OS
+.DS_Store
+Thumbs.db

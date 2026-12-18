@@ -1,0 +1,8 @@
+# CPU-only test deps (torch is installed from the CPU index first)
+transformers>=5
+peft>=0.17
+accelerate>=1
+tokenizers
+scikit-learn
+pandas
+pytest

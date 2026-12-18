@@ -1,0 +1,2 @@
+[lint.per-file-ignores]
+"llm_lora_sentiment.ipynb" = ["F821"]
